@@ -1,2 +1,17 @@
-# obrahub
-Plataforma inteligente para gestão de obras
+ObraHub
+│
+├── app/
+│
+├── backend/
+│
+├── database/
+│
+├── docs/
+│
+├── design/
+│
+├── api/
+│
+├── assets/
+│
+└── README.md
